@@ -135,7 +135,7 @@ Numbers without narrative are noise. I translate findings into compelling storie
 
 </div>
 
-> 🔗 *Replace each `#` placeholder with your actual repository links.*
+> 🔗 *check out on my projects *
 
 ---
 
