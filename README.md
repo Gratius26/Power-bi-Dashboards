@@ -18,7 +18,7 @@
 
 ---
 
-## 👋 Hello, I'm Gratius26
+## 👋 Hello, I'm Gratius
 
 <img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
